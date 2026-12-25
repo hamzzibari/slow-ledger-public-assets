@@ -14,11 +14,11 @@ GitHub Pages로 **앱 소개 · 고객지원** 페이지를 게시하는 저장�
 |------|------|
 | `index.html` | 앱 소개 |
 | `support/index.html` | 고객지원 |
+| `privacy/index.html` | 개인정보 처리방침(가족 테스트 빌드) |
 | `styles.css` | 공통 스타일 |
 | `announcements/images/` | 공지 이미지 보관(실제 가족 데이터 금지) |
 
-개인정보 처리방침 **확정본**은 필수 법적 정보 확인 후 `privacy/index.html`로 추가합니다.  
-현재는 검토 초안만 비공개 산출물로 관리합니다.
+개인정보 처리방침은 `privacy/index.html`에 가족 테스트 빌드 적용 범위로 게시합니다. 정식 출시 시 실제 동작 및 처리 항목에 맞춰 갱신합니다.
 
 ## GitHub Pages 게시 (운영자)
 
